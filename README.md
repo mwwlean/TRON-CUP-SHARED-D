@@ -1,22 +1,20 @@
 # TRON CUP 2027
 Shared Team Directory
 
-TRON CUP 2027 is a cybersecurity competition scored with the KNOW-DO-LEARN framework. Four players share this repository. Each player works on their own branch, uploads write-ups and screenshots, and pushes changes to GitHub.
+We are a team of four competing in TRON CUP 2027. The competition uses the KNOW-DO-LEARN scoring framework. This repo is where we share write-ups, screenshots, and notes.
 
-## Players and Branches
+## The Team
 
-| Player | Branch |
-|--------|--------|
-| Jan | jan-branch |
-| Tope | tope-branch |
-| Patrick | patrick-branch |
-| Collins | collins-branch |
-
-The `main` branch holds the base structure and shared resources. Never work directly on main.
+| Player | Branch | Folder |
+|--------|--------|--------|
+| Jan | jan-branch | `jan/` |
+| Tope | tope-branch | `tope/` |
+| Patrick | patrick-branch | `patrick/` |
+| Collins | collins-branch | `collins/` |
 
 ## Getting Started
 
-Clone the repository to your machine.
+Clone the repo.
 
 ```bash
 git clone https://github.com/mwwlean/TRON-CUP-SHARED-D.git
@@ -29,71 +27,59 @@ Switch to your branch.
 git checkout jan-branch
 ```
 
-Replace `jan-branch` with your own branch name.
+Replace `jan-branch` with your own.
 
 ## Saving Your Work
 
-Stage all your changes.
+Stage your changes.
 
 ```bash
 git add -A
 ```
 
-Commit with a short message describing what you did.
+Commit with a message.
 
 ```bash
 git commit -m "[jan] solve: sql injection challenge"
 ```
 
-Push your branch to GitHub.
+Push to GitHub.
 
 ```bash
 git push origin jan-branch
 ```
 
-## Getting Updates from Main
+## Getting Updates
 
-If the team adds shared tools or templates to main, pull them into your branch.
+Pull shared updates from main.
 
 ```bash
 git pull origin main
 ```
 
-## Pulling Your Teammate's Latest Work
-
-If you need to see what someone else pushed, pull their branch.
+Pull a teammate's latest work.
 
 ```bash
 git pull origin tope-branch
 ```
 
-## Full Example: Start to Finish
-
-```bash
-git clone https://github.com/mwwlean/TRON-CUP-SHARED-D.git
-cd TRON-CUP-SHARED-D
-git checkout jan-branch
-
-# do your work: write-ups, screenshots, flags
-
-git add -A
-git commit -m "[jan] solve: xss reflected challenge"
-git push origin jan-branch
-```
-
 ## Folder Structure
 
 ```
-templates/           Reusable write-up and screenshot templates
-shared/tools/        Tool cheatsheets everyone can use
-shared/references/   Official docs, CVE references
-team-alpha/          Team Alpha challenges, screenshots, flags, notes
-team-bravo/          Team Bravo workspace
-team-charlie/        Team Charlie workspace
-team-delta/          Team Delta workspace
-```
+jan/                 Jan's workspace
+  challenges/        Challenge write-ups
+  screenshots/       Evidence screenshots
+  flags/             Captured flags log
+  notes/             Scratch notes
 
-Each team folder has four subfolders: `challenges/`, `screenshots/`, `flags/`, and `notes/`.
+tope/                Tope's workspace
+patrick/             Patrick's workspace
+collins/             Collins' workspace
+
+templates/           Write-up and screenshot templates
+shared/tools/        Tool cheatsheets
+shared/references/   Docs and CVE references
+```
 
 ## KNOW - DO - LEARN
 
@@ -103,4 +89,4 @@ Each team folder has four subfolders: `challenges/`, `screenshots/`, `flags/`, a
 | DO | Solve the challenge hands-on | Methodology, commands, evidence, flag |
 | LEARN | Explain defense and remediation | Root cause, fix, prevention |
 
-Documentation quality matters. A flag with a solid write-up scores higher than a flag with no explanation.
+A flag with a solid write-up scores higher than a flag with no explanation.
