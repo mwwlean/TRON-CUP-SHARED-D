@@ -77,8 +77,6 @@ patrick/             Patrick's workspace
 collins/             Collins' workspace
 
 templates/           Write-up and screenshot templates
-shared/tools/        Tool cheatsheets
-shared/references/   Docs and CVE references
 ```
 
 ## KNOW - DO - LEARN

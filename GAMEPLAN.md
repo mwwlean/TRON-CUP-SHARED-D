@@ -10,7 +10,7 @@ Clone this repo and test the git workflow. Make sure you can push and pull witho
 
 Practice one mock write-up together using `templates/CHALLENGE-WRITEUP.md`. This saves time on game day.
 
-Review the OWASP Top 10 and common CTF patterns. Save cheatsheets in `shared/tools/`.
+Review the OWASP Top 10 and common CTF patterns.
 
 ## Competition Start: First 15 Minutes
 

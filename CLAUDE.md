@@ -6,7 +6,7 @@ We are participants in a cybersecurity CTF competition that uses the KNOW-DO-LEA
 
 ## What this repo is for
 
-Each player has their own branch and folder to store challenge write-ups, screenshots, flags, and notes. The templates and shared tools live on main.
+Each player has their own branch and folder to store challenge write-ups, screenshots, flags, and notes. Templates live on main.
 
 ## What Claude should do here
 
@@ -22,7 +22,6 @@ tope/          Tope's workspace
 patrick/       Patrick's workspace
 collins/       Collins' workspace
 templates/     Write-up and screenshot templates
-shared/        Tools and references everyone can use
 ```
 
 ## Branches
@@ -34,11 +33,11 @@ shared/        Tools and references everyone can use
 | Patrick | patrick-branch |
 | Collins | collins-branch |
 
-Main holds shared resources. Each player works only on their own branch.
+Main holds templates. Each player works only on their own branch.
 
 ## Branch rules
 
-Before committing or pushing, check what branch the user is on. Run `git branch --show-current` to find out. Always push to that branch. Never push to someone else's branch. Never push directly to main unless the user is adding shared resources.
+Before committing or pushing, check what branch the user is on. Run `git branch --show-current` to find out. Always push to that branch. Never push to someone else's branch. Never push directly to main.
 
 If the user is on `jan-branch`, push to `jan-branch`. If they are on `tope-branch`, push to `tope-branch`. Always match.
 
