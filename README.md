@@ -55,13 +55,45 @@ TRON-CUP-SHARED-D/
 
 ---
 
-## How To Use
+## Branch Workflow
 
-1. Each team works in their own folder (`team-alpha/`, `team-bravo/`, etc.)
+Each player has their own branch:
+
+| Player | Branch | Command to Switch |
+|--------|--------|-------------------|
+| **Jan** | `jan-branch` | `git checkout jan-branch` |
+| **Tope** | `tope-branch` | `git checkout tope-branch` |
+| **Patrick** | `patrick-branch` | `git checkout patrick-branch` |
+| **Collins** | `collins-branch` | `git checkout collins-branch` |
+
+### How to Work
+
+```bash
+# 1. Clone the repo
+git clone https://github.com/mwwlean/TRON-CUP-SHARED-D.git
+cd TRON-CUP-SHARED-D
+
+# 2. Switch to YOUR branch
+git checkout jan-branch   # (use your name)
+
+# 3. Do your work — write-ups, screenshots, flags
+
+# 4. Save your work
+git add -A
+git commit -m "[jan] solve: challenge-name"
+git push origin jan-branch
+
+# 5. Get latest from main (shared updates)
+git pull origin main
+```
+
+### Rules
+1. **Work on YOUR branch only** — don't push to someone else's branch
 2. Use the templates in `templates/` to document every challenge
 3. Upload screenshots to your team's `screenshots/` folder
 4. Log every flag in your team's `flags/FLAGS.md`
-5. Share useful tools and references in `shared/`
+5. Share useful tools and references in `shared/` (commit to main)
+6. **Commit often** — don't lose your work
 
 ---
 
