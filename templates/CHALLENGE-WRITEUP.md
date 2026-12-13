@@ -49,7 +49,7 @@ Copy this file into your team's `challenges/` folder for each challenge. Name th
 paste your exact commands here (with screenshots)
 ```
 
-**Evidence.** Reference your screenshots: `![description](../screenshots/filename.png)`
+**Evidence.** Reference your screenshots: `![description](../screenshots/challenge-name/01-description.png)`
 
 **Flag.**
 

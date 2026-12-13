@@ -68,7 +68,7 @@ git pull origin tope-branch
 ```
 jan/                 Jan's workspace
   challenges/        Challenge write-ups
-  screenshots/       Evidence screenshots
+  screenshots/       One folder per challenge, screenshots inside
   flags/             One file per captured flag, named after the challenge
   notes/             Scratch notes
 

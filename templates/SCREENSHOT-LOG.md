@@ -1,14 +1,27 @@
-# Screenshot Log
+# Screenshot Guide
 
-Name your screenshots clearly: `challenge-name_step-description_01.png`
+Create a folder inside `screenshots/` for each challenge. Name the folder after the challenge. Name each file with a number and short description.
 
-Example: `sql-login_burp-request_01.png`
+## Example
 
-| # | Filename | Challenge | Description | Taken By | Time |
-|---|----------|-----------|-------------|----------|------|
-| 1 | | | | | |
-| 2 | | | | | |
-| 3 | | | | | |
+```
+screenshots/
+  sql-injection/
+    01-login-page.png
+    02-payload-sent.png
+    03-admin-dashboard.png
+    04-flag-found.png
+  xss-reflected/
+    01-input-field.png
+    02-alert-popup.png
+```
+
+## Referencing in write-ups
+
+```markdown
+![Login page](../screenshots/sql-injection/01-login-page.png)
+![Flag found](../screenshots/sql-injection/04-flag-found.png)
+```
 
 ## Tips
 

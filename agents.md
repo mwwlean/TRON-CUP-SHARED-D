@@ -120,6 +120,6 @@ Challenge write-ups: `your-folder/challenges/challenge-name.md`
 
 Flags: `your-folder/flags/challenge-name.md` (one file per flag, named after the challenge)
 
-Screenshots: `your-folder/screenshots/challenge-name_description_01.png`
+Screenshots: `your-folder/screenshots/challenge-name/01-description.png` (one folder per challenge)
 
 Quick notes during competition: copy `templates/QUICK-NOTES.md` into your `notes/` folder.
