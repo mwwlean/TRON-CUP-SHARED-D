@@ -27,4 +27,51 @@ shared/        Tools and references everyone can use
 
 ## Branches
 
-Each player works on their own branch: `jan-branch`, `tope-branch`, `patrick-branch`, `collins-branch`. Main holds shared resources.
+| Player | Branch |
+|--------|--------|
+| Jan | jan-branch |
+| Tope | tope-branch |
+| Patrick | patrick-branch |
+| Collins | collins-branch |
+
+Main holds shared resources. Each player works only on their own branch.
+
+## Branch rules
+
+Before committing or pushing, check what branch the user is on. Run `git branch --show-current` to find out. Always push to that branch. Never push to someone else's branch. Never push directly to main unless the user is adding shared resources.
+
+If the user is on `jan-branch`, push to `jan-branch`. If they are on `tope-branch`, push to `tope-branch`. Always match.
+
+## Git commands
+
+Check current branch:
+
+```bash
+git branch --show-current
+```
+
+Save and push work:
+
+```bash
+git add -A
+git commit -m "[player-name] solve: challenge-name"
+git push origin $(git branch --show-current)
+```
+
+Pull latest from main:
+
+```bash
+git pull origin main
+```
+
+Pull a teammate's work:
+
+```bash
+git pull origin tope-branch
+```
+
+Switch to your branch:
+
+```bash
+git checkout jan-branch
+```

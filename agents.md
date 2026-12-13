@@ -76,6 +76,44 @@ Do not leave the LEARN section empty or generic. It is scored. Specific fixes be
 
 Do not make up information. If you do not know the exact CVE or reference, say so.
 
+## Git workflow
+
+Before doing anything, check what branch the user is on.
+
+```bash
+git branch --show-current
+```
+
+That branch is where you push. If the user is on `jan-branch`, you push to `jan-branch`. If they are on `patrick-branch`, you push to `patrick-branch`. Always match the current branch. Never guess. Never push to someone else's branch.
+
+After creating or updating a write-up, save and push:
+
+```bash
+git add -A
+git commit -m "[jan] solve: challenge-name"
+git push origin $(git branch --show-current)
+```
+
+Replace `[jan]` with the player's name. Replace `challenge-name` with the actual challenge.
+
+To get shared updates from main:
+
+```bash
+git pull origin main
+```
+
+To see what a teammate pushed:
+
+```bash
+git pull origin tope-branch
+```
+
+To switch branches:
+
+```bash
+git checkout jan-branch
+```
+
 ## File naming
 
 Challenge write-ups: `your-folder/challenges/challenge-name.md`
