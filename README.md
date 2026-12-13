@@ -69,7 +69,7 @@ git pull origin tope-branch
 jan/                 Jan's workspace
   challenges/        Challenge write-ups
   screenshots/       Evidence screenshots
-  flags/             Captured flags log
+  flags/             One file per captured flag, named after the challenge
   notes/             Scratch notes
 
 tope/                Tope's workspace

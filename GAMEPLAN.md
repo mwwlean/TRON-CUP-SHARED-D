@@ -38,7 +38,7 @@ For every challenge, follow this cycle.
 5. Stuck for 30 minutes? Move on. Come back later.
 6. Solved? Write it up immediately.
 7. Write the defense section. Five minutes. This is your LEARN section.
-8. Log the flag in your `flags/FLAGS.md`.
+8. Log the flag in your `flags/` folder. One file per challenge, named after it. Use `templates/FLAG.md`.
 9. Push your work.
 10. Next challenge.
 
@@ -55,7 +55,7 @@ After solving a challenge, push immediately.
 ```bash
 git add -A
 git commit -m "[jan] solve: challenge-name"
-git push origin jan-branch
+git push origin branch-name
 ```
 
 ## What Wins Competitions

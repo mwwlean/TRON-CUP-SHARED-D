@@ -46,7 +46,7 @@ Copy this file into your team's `challenges/` folder for each challenge. Name th
 **Commands and payloads.**
 
 ```
-paste your exact commands here
+paste your exact commands here (with screenshots)
 ```
 
 **Evidence.** Reference your screenshots: `![description](../screenshots/filename.png)`

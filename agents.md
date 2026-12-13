@@ -62,7 +62,7 @@ Use markdown. Simple tables, code blocks for commands, bold for emphasis. No fan
 
 Name screenshots clearly: `challenge-name_step-description_01.png`. Save them in your `screenshots/` folder.
 
-Log every flag in your `flags/FLAGS.md` immediately after capture.
+Log every flag as its own file in your `flags/` folder. Name it after the challenge: `flags/sql-injection.md`, `flags/xss-reflected.md`. Use the template in `templates/FLAG.md`.
 
 ## What not to do
 
@@ -117,6 +117,8 @@ git checkout jan-branch
 ## File naming
 
 Challenge write-ups: `your-folder/challenges/challenge-name.md`
+
+Flags: `your-folder/flags/challenge-name.md` (one file per flag, named after the challenge)
 
 Screenshots: `your-folder/screenshots/challenge-name_description_01.png`
 
