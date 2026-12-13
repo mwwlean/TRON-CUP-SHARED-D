@@ -1,73 +1,67 @@
 # TRON CUP 2027 Game Plan
 
-This is our strategy for the competition. The KNOW-DO-LEARN framework means documentation is part of the score. A well-documented solve is worth more than a bare flag.
+## KNOW - DO - LEARN
 
-## Before Competition Day
+Every challenge you solve has three parts. All three are scored.
 
-Install and test your tools. Everyone should be able to run Burp Suite, Nmap, Wireshark, CyberChef, and Python before the contest starts.
+### KNOW — Understand what you are dealing with
 
-Clone this repo and test the git workflow. Make sure you can push and pull without issues.
+Before you touch anything, research. What is this vulnerability? How does it work? Where have you seen it before? Read the challenge description carefully. Look up the concept. Understand the attack before you attempt it.
 
-Practice one mock write-up together using `templates/CHALLENGE-WRITEUP.md`. This saves time on game day.
+This is not wasted time. The teams that research first solve faster than the teams that guess.
 
-Review the OWASP Top 10 and common CTF patterns.
+### DO — Solve it and prove it
 
-## Competition Start: First 15 Minutes
+Now you work. Try things. Run tools. Test payloads. Document every step as you go. Take screenshots before, during, and after. Write down the exact commands you used. If it worked, explain why. If it failed, explain why.
 
-Do not touch any challenges yet. Spend the first 15 minutes on recon.
+Your write-up should be clear enough that a teammate who was not there can follow your steps and get the same result.
 
-Read every challenge description. Note the categories and point values. Identify which ones look solvable fast. Each person claims their first target.
+### LEARN — Explain how to defend against it
 
-### Priority Order
+This is where most teams lose points. They capture the flag and move on. Do not do that.
 
-| Priority | What to target | Why |
-|----------|---------------|-----|
-| First | Easy, low-point challenges | Get on the board fast |
-| Second | Medium challenges in your specialty | Play to your strengths |
-| Third | Hard challenges | Only after easy and medium are done |
-| Last | Challenges nobody recognizes | Do not burn time guessing |
+Explain the root cause. Why did this vulnerability exist? What could an attacker do with it in a real system? How should it be fixed? Be specific. "Use better security" is not a fix. "Use parameterized queries instead of string concatenation in the login handler" is a fix.
 
-## The Solve Loop
+## THE LOOP
 
-For every challenge, follow this cycle.
+This is the cycle we follow for every challenge.
 
-1. Read the challenge description.
-2. Research the concept. Five minutes max. This is your KNOW section.
-3. Attempt the challenge. Set a time limit.
-4. Stuck for 15 minutes? Ask a teammate for fresh eyes.
-5. Stuck for 30 minutes? Move on. Come back later.
-6. Solved? Write it up immediately.
-7. Write the defense section. Five minutes. This is your LEARN section.
-8. Log the flag in your `flags/` folder. One file per challenge, named after it. Use `templates/FLAG.md`.
-9. Push your work.
-10. Next challenge.
-
-## The Last Hour
-
-Stop solving new challenges. This hour is for documentation.
-
-Every solved challenge needs a complete write-up with all three sections: KNOW, DO, and LEARN. Screenshots saved and referenced. Flags logged. LEARN sections with specific fixes, not generic advice.
-
-## Pushing Your Work
-
-After solving a challenge, push immediately.
-
-```bash
-git add -A
-git commit -m "[jan] solve: challenge-name"
-git push origin branch-name
+```
+READ → RESEARCH → ATTEMPT → DOCUMENT → DEFEND → NEXT
 ```
 
-## What Wins Competitions
+1. Read the challenge description.
+2. Research the concept. This is your KNOW.
+3. Attempt the challenge. This is your DO.
+4. Document what you did. Screenshots, commands, evidence.
+5. Write the defense. This is your LEARN.
+6. Log the flag. Push your work.
+7. Move to the next challenge.
 
-Speed on easy challenges. Do not overthink the low-point ones.
+Do not skip steps. Do not save documentation for later. Write as you go.
 
-Documentation discipline. Write as you go, not at the end.
+## MINDSET
 
-Defense knowledge. The LEARN section is scored, not filler.
+### BE CURIOUS
 
-Time management. Know when to move on.
+Do not just solve it. Understand it. Ask why it works. Ask what happens if you change the payload. Ask what the developer did wrong. Curiosity is the difference between capturing a flag and actually learning something.
 
-Coordination. No two people working the same challenge without knowing it.
+### SLOW IS SMOOTH, SMOOTH IS FAST
 
-Evidence quality. Screenshots that tell the story.
+Do not rush. Do not panic when other teams score first. A clean solve with solid documentation beats three sloppy flags with no write-ups. Take your time. Read carefully. Think before you type.
+
+### DO NOT PRESSURE YOURSELF ON TIME
+
+The clock is there but it is not your enemy. If you rush, you make mistakes. If you make mistakes, you waste more time fixing them. Work at a steady pace. Quality over speed.
+
+### STUCK IS NORMAL
+
+Every team gets stuck. That is part of the game. If a challenge is not moving after 15 minutes, step back. Look at it from a different angle. Ask a teammate. Or move on and come back later with fresh eyes.
+
+### DOCUMENT EVERYTHING
+
+If you did not write it down, it did not happen. Screenshots are proof. Write-ups are points. The flag alone is not enough.
+
+### HELP EACH OTHER
+
+This is a team game. If you figured something out, share it. If a teammate is stuck, offer a fresh perspective. Nobody wins alone.
