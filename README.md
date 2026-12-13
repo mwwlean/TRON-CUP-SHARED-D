@@ -1,108 +1,106 @@
-# TRON CUP 2027 — Shared Team Directory
+# TRON CUP 2027
+Shared Team Directory
 
-## Competition: TRON CUP 2027
-## Scoring Framework: KNOW - DO - LEARN
-## Teams: 4
+TRON CUP 2027 is a cybersecurity competition scored with the KNOW-DO-LEARN framework. Four players share this repository. Each player works on their own branch, uploads write-ups and screenshots, and pushes changes to GitHub.
 
----
+## Players and Branches
 
-## Directory Structure
+| Player | Branch |
+|--------|--------|
+| Jan | jan-branch |
+| Tope | tope-branch |
+| Patrick | patrick-branch |
+| Collins | collins-branch |
 
-```
-TRON-CUP-SHARED-D/
-├── README.md                    # You are here
-├── GAMEPLAN.md                  # Master strategy and playbook
-├── SCOREBOARD.md                # Internal score tracker
-│
-├── templates/                   # Reusable templates for all teams
-│   ├── CHALLENGE-WRITEUP.md     # Per-challenge documentation template
-│   ├── SCREENSHOT-LOG.md        # Screenshot evidence log template
-│   └── QUICK-NOTES.md           # Quick notes during competition
-│
-├── shared/                      # Cross-team resources
-│   ├── tools/                   # Tool cheatsheets and scripts
-│   ├── references/              # Official docs, CVE references
-│   └── wordlists/               # Common wordlists, payloads
-│
-├── team-alpha/                  # Team Alpha workspace
-│   ├── README.md                # Team roster and role assignments
-│   ├── challenges/              # Challenge write-ups (KNOW/DO/LEARN)
-│   ├── screenshots/             # Evidence screenshots
-│   ├── flags/                   # Captured flags log
-│   └── notes/                   # Scratch notes
-│
-├── team-bravo/                  # Team Bravo workspace
-│   ├── README.md
-│   ├── challenges/
-│   ├── screenshots/
-│   ├── flags/
-│   └── notes/
-│
-├── team-charlie/                # Team Charlie workspace
-│   ├── README.md
-│   ├── challenges/
-│   ├── screenshots/
-│   ├── flags/
-│   └── notes/
-│
-└── team-delta/                  # Team Delta workspace
-    ├── README.md
-    ├── challenges/
-    ├── screenshots/
-    ├── flags/
-    └── notes/
-```
+The `main` branch holds the base structure and shared resources. Never work directly on main.
 
----
+## Getting Started
 
-## Branch Workflow
-
-Each player has their own branch:
-
-| Player | Branch | Command to Switch |
-|--------|--------|-------------------|
-| **Jan** | `jan-branch` | `git checkout jan-branch` |
-| **Tope** | `tope-branch` | `git checkout tope-branch` |
-| **Patrick** | `patrick-branch` | `git checkout patrick-branch` |
-| **Collins** | `collins-branch` | `git checkout collins-branch` |
-
-### How to Work
+Clone the repository to your machine.
 
 ```bash
-# 1. Clone the repo
 git clone https://github.com/mwwlean/TRON-CUP-SHARED-D.git
 cd TRON-CUP-SHARED-D
+```
 
-# 2. Switch to YOUR branch
-git checkout jan-branch   # (use your name)
+Switch to your branch.
 
-# 3. Do your work — write-ups, screenshots, flags
+```bash
+git checkout jan-branch
+```
 
-# 4. Save your work
+Replace `jan-branch` with your own branch name.
+
+## Saving Your Work
+
+Stage all your changes.
+
+```bash
 git add -A
-git commit -m "[jan] solve: challenge-name"
-git push origin jan-branch
+```
 
-# 5. Get latest from main (shared updates)
+Commit with a short message describing what you did.
+
+```bash
+git commit -m "[jan] solve: sql injection challenge"
+```
+
+Push your branch to GitHub.
+
+```bash
+git push origin jan-branch
+```
+
+## Getting Updates from Main
+
+If the team adds shared tools or templates to main, pull them into your branch.
+
+```bash
 git pull origin main
 ```
 
-### Rules
-1. **Work on YOUR branch only** — don't push to someone else's branch
-2. Use the templates in `templates/` to document every challenge
-3. Upload screenshots to your team's `screenshots/` folder
-4. Log every flag in your team's `flags/FLAGS.md`
-5. Share useful tools and references in `shared/` (commit to main)
-6. **Commit often** — don't lose your work
+## Pulling Your Teammate's Latest Work
 
----
+If you need to see what someone else pushed, pull their branch.
 
-## KNOW - DO - LEARN Framework
+```bash
+git pull origin tope-branch
+```
 
-| Phase | What It Means | What You Submit |
+## Full Example: Start to Finish
+
+```bash
+git clone https://github.com/mwwlean/TRON-CUP-SHARED-D.git
+cd TRON-CUP-SHARED-D
+git checkout jan-branch
+
+# do your work: write-ups, screenshots, flags
+
+git add -A
+git commit -m "[jan] solve: xss reflected challenge"
+git push origin jan-branch
+```
+
+## Folder Structure
+
+```
+templates/           Reusable write-up and screenshot templates
+shared/tools/        Tool cheatsheets everyone can use
+shared/references/   Official docs, CVE references
+team-alpha/          Team Alpha challenges, screenshots, flags, notes
+team-bravo/          Team Bravo workspace
+team-charlie/        Team Charlie workspace
+team-delta/          Team Delta workspace
+```
+
+Each team folder has four subfolders: `challenges/`, `screenshots/`, `flags/`, and `notes/`.
+
+## KNOW - DO - LEARN
+
+| Phase | What it means | What you submit |
 |-------|--------------|-----------------|
-| **KNOW** | Research the vulnerability/concept | Background notes, references, tool docs |
-| **DO** | Solve the challenge hands-on | Methodology, commands, evidence, flag |
-| **LEARN** | Explain defense and remediation | Root cause, fix, prevention, lessons |
+| KNOW | Research the vulnerability or concept | Background notes and references |
+| DO | Solve the challenge hands-on | Methodology, commands, evidence, flag |
+| LEARN | Explain defense and remediation | Root cause, fix, prevention |
 
-> Documentation quality matters. A flag with a solid write-up scores higher than a flag alone.
+Documentation quality matters. A flag with a solid write-up scores higher than a flag with no explanation.

@@ -1,13 +1,11 @@
-# Team Alpha — Flag Log
+# Team Alpha — Flags
 
-> Log every flag immediately after capture. Don't wait.
+Log every flag immediately after capture.
 
-| # | Challenge | Category | Flag | Points | Solved By | Time | Write-Up Done? |
-|---|-----------|----------|------|--------|-----------|------|----------------|
-| 1 | | | | | | | [ ] |
-| 2 | | | | | | | [ ] |
-| 3 | | | | | | | [ ] |
-| 4 | | | | | | | [ ] |
-| 5 | | | | | | | [ ] |
+| # | Challenge | Category | Flag | Points | Solved By | Time | Write-Up |
+|---|-----------|----------|------|--------|-----------|------|----------|
+| 1 | | | | | | | |
+| 2 | | | | | | | |
+| 3 | | | | | | | |
 
-**Total Points:** _0_
+**Total Points:** 0

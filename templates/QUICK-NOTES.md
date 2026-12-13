@@ -1,26 +1,21 @@
-# Quick Notes — [Challenge Name]
+# Quick Notes
 
-> For fast notes during the competition. Clean up into a proper write-up after.
+For fast notes during competition. Clean up into a proper write-up after.
 
-**Challenge:** 
-**Category:** 
-**Who's working on it:** 
-
----
+**Challenge:**
+**Category:**
+**Working on it:**
 
 ## Observations
-- 
 
 ## Tried
-- 
 
 ## Worked
-- 
 
 ## Flag
-```
 
 ```
 
-## TODO
-- [ ] 
+```
+
+## Still to do

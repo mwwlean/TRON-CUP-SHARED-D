@@ -1,26 +1,21 @@
 # Team Charlie
+TRON CUP 2027
 
-## TRON CUP 2027
+## Roster
 
-### Roster
+| Role | Name | Focus |
+|------|------|-------|
+| Team Lead | | Strategy and time management |
+| Attacker | | Exploitation and reverse engineering |
+| Analyst | | Forensics, OSINT, cryptography |
+| Documenter | | Write-ups, screenshots, evidence |
 
-| Role | Name | Focus Area |
-|------|------|------------|
-| **Team Lead** | _TBD_ | Strategy, coordination, time management |
-| **Attacker** | _TBD_ | Web exploitation, reverse engineering |
-| **Analyst** | _TBD_ | Forensics, OSINT, cryptography |
-| **Documenter** | _TBD_ | Write-ups, screenshots, evidence collection |
+## Workflow
 
-### Rules
+Use the template in `templates/CHALLENGE-WRITEUP.md` for every challenge. Screenshot everything and save to `screenshots/`. Log every flag in `flags/FLAGS.md`. Share useful findings in `shared/`.
 
-1. Every challenge gets a write-up — use `templates/CHALLENGE-WRITEUP.md`
-2. Screenshot everything before and after — save to `screenshots/`
-3. Log every flag immediately in `flags/FLAGS.md`
-4. Communicate findings in `notes/` for the team
-5. Don't hoard knowledge — if it helps other teams, put it in `shared/`
-
-### Status
+## Challenge Status
 
 | Challenge | Category | KNOW | DO | LEARN | Points |
 |-----------|----------|------|----|-------|--------|
-| _example_ | _Web_ | Done | Done | Done | _100_ |
+| | | | | | |

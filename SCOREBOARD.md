@@ -1,38 +1,29 @@
-# TRON CUP 2027 — Internal Scoreboard
+# TRON CUP 2027 Scoreboard
 
-> Track your progress here. Update after every flag capture.
-
----
+Update this after every flag capture.
 
 ## Leaderboard
 
-| Rank | Team | Flags | KNOW Score | DO Score | LEARN Score | Total |
-|------|------|-------|------------|----------|-------------|-------|
-| - | Alpha | 0 | - | - | - | 0 |
-| - | Bravo | 0 | - | - | - | 0 |
-| - | Charlie | 0 | - | - | - | 0 |
-| - | Delta | 0 | - | - | - | 0 |
-
----
+| Team | Flags | KNOW | DO | LEARN | Total |
+|------|-------|------|----|-------|-------|
+| Alpha | 0 | 0 | 0 | 0 | 0 |
+| Bravo | 0 | 0 | 0 | 0 | 0 |
+| Charlie | 0 | 0 | 0 | 0 | 0 |
+| Delta | 0 | 0 | 0 | 0 | 0 |
 
 ## Challenge Tracker
+
+Mark each cell as Solved, In Progress, Stuck, or Skipped.
 
 | Challenge | Category | Points | Alpha | Bravo | Charlie | Delta |
 |-----------|----------|--------|-------|-------|---------|-------|
 | | | | | | | |
-| | | | | | | |
-| | | | | | | |
-
-> Mark: Solved / In Progress / Stuck / Skipped
-
----
 
 ## Timeline
 
-| Time | Event | Team | Notes |
-|------|-------|------|-------|
-| | Competition start | ALL | |
-| | | | |
-| | | | |
-| | Last hour — documentation blitz | ALL | Stop new challenges, finish write-ups |
-| | Competition end | ALL | |
+| Time | Event | Notes |
+|------|-------|-------|
+| | Competition start | |
+| | | |
+| | Last hour: finish all write-ups | |
+| | Competition end | |

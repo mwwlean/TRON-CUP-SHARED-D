@@ -1,26 +1,15 @@
-# Screenshot Evidence Log
+# Screenshot Log
 
-> Keep a running log of all screenshots. Name files clearly.
-> Naming convention: `CHALLENGE-NAME_step-description_##.png`
-> Example: `sql-login_burp-request_01.png`
+Name your screenshots clearly: `challenge-name_step-description_01.png`
 
----
+Example: `sql-login_burp-request_01.png`
 
 | # | Filename | Challenge | Description | Taken By | Time |
 |---|----------|-----------|-------------|----------|------|
 | 1 | | | | | |
 | 2 | | | | | |
 | 3 | | | | | |
-| 4 | | | | | |
-| 5 | | | | | |
 
----
+## Tips
 
-## Screenshot Tips
-
-- Capture the **full browser/terminal window** — partial crops lose context
-- Include the **URL bar** for web challenges
-- Include **timestamps** in terminal captures
-- Take a **before and after** for every exploit
-- **Annotate** important areas if needed (arrows, boxes)
-- Save as PNG (lossless) not JPEG
+Capture the full browser or terminal window. Partial crops lose context. Include the URL bar for web challenges. Include timestamps in terminal captures. Take a before and after for every exploit. Save as PNG, not JPEG.
