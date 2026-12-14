@@ -1,0 +1,145 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 7 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 3300 >>
+stream
+BT /F2 18 Tf 50 782 Td (P3-07 — Second Rotating C2) Tj ET
+BT /F1 9 Tf 50 748 Td (Field    Value) Tj ET
+BT /F1 10 Tf 50 735 Td (|-------|-------|) Tj ET
+BT /F1 9 Tf 50 721 Td (Challenge Name    P3-07 - Second Rotating C2) Tj ET
+BT /F1 9 Tf 50 708 Td (Category    Network Forensics / C2 Detection) Tj ET
+BT /F1 9 Tf 50 695 Td (Difficulty    Medium) Tj ET
+BT /F1 9 Tf 50 682 Td (Points    993) Tj ET
+BT /F1 9 Tf 50 669 Td (Solved By    Jan) Tj ET
+BT /F1 9 Tf 50 656 Td (Date and Time    2026-12-14) Tj ET
+BT /F2 14 Tf 50 613 Td (KNOW — Research) Tj ET
+BT /F1 10 Tf 50 585 Td (Objective. Identify the second distinct rotating C2 \(Command and Control\) hostname, its destination) Tj ET
+BT /F1 10 Tf 50 571 Td (IPv4 address, and the URI path used for communication. Submit as CTK{hostname|IPv4|URI}.) Tj ET
+BT /F1 10 Tf 50 551 Td (Background. A rotating C2 is a technique where malware cycles through multiple hostnames or IP) Tj ET
+BT /F1 10 Tf 50 537 Td (addresses to communicate with its command server. This makes it harder to block — if a defender) Tj ET
+BT /F1 10 Tf 50 523 Td (blacklists one domain, the malware switches to the next. Attackers use DNS rotation, domain) Tj ET
+BT /F1 10 Tf 50 509 Td (generation algorithms \(DGAs\), or preconfigured hostname lists to keep the C2 channel alive.) Tj ET
+BT /F1 10 Tf 50 489 Td (In network forensics, rotating C2 traffic stands out because you see HTTP requests to multiple) Tj ET
+BT /F1 10 Tf 50 475 Td (different hostnames that share the same URI path, beaconing interval, or response pattern. The) Tj ET
+BT /F1 10 Tf 50 461 Td ("second" rotating C2 means there are at least two separate C2 channels, each using its own set of) Tj ET
+BT /F1 10 Tf 50 447 Td (hostnames and IPs.) Tj ET
+BT /F1 10 Tf 50 427 Td (References.) Tj ET
+BT /F1 10 Tf 60 413 Td (  - Security Onion Hunt interface \(Suricata alerts + Zeek HTTP logs\)) Tj ET
+BT /F1 10 Tf 60 399 Td (  - MITRE ATT&CK T1071.001 — Application Layer Protocol: Web Protocols) Tj ET
+BT /F1 10 Tf 60 385 Td (  - MITRE ATT&CK T1568.002 — Dynamic Resolution: Domain Generation Algorithms) Tj ET
+BT /F1 10 Tf 50 365 Td (Initial observations. The challenge tags confirm this is HTTP-based C2 visible in Security Onion.) Tj ET
+BT /F1 10 Tf 50 351 Td (Phase 3 traffic needs to be isolated by date. The challenge says "second distinct," meaning the) Tj ET
+BT /F1 10 Tf 50 337 Td (first rotating C2 was identified in a prior challenge \(or is visible in the same data\).) Tj ET
+BT /F2 14 Tf 50 293 Td (DO — Solution) Tj ET
+BT /F2 12 Tf 50 259 Td (Step 1 — Set the time range to Phase 3) Tj ET
+BT /F1 10 Tf 50 235 Td (In Security Onion Hunt, set the time picker to the Phase 3 date window.) Tj ET
+BT /F2 12 Tf 50 209 Td (Step 2 — Query Suricata for C2 and trojan alerts) Tj ET
+BT /F3 10 Tf 50 185 Td (event.module: suricata AND alert.category: "A Network Trojan was detected") Tj ET
+BT /F1 10 Tf 50 165 Td (This surfaces any alerts where Suricata flagged known C2 traffic patterns.) Tj ET
+BT /F2 12 Tf 50 139 Td (Step 3 — Query Zeek HTTP logs grouped by domain, IP, and URI) Tj ET
+BT /F3 10 Tf 50 115 Td (event.dataset: zeek.http | groupby url.domain destination.ip url.path) Tj ET
+BT /F1 10 Tf 50 95 Td (Look for:) Tj ET
+BT /F1 10 Tf 60 81 Td (  - Domains with random or DGA-like names) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 9 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 3514 >>
+stream
+BT /F1 10 Tf 60 792 Td (  - Multiple hostnames hitting the same destination IP \(rotation\)) Tj ET
+BT /F1 10 Tf 60 778 Td (  - Repeated URI paths across different hostnames \(shared C2 endpoint\)) Tj ET
+BT /F2 12 Tf 50 752 Td (Step 4 — Identify the two distinct C2 channels) Tj ET
+BT /F1 10 Tf 50 728 Td (Compare the grouped results. Each C2 channel will have:) Tj ET
+BT /F1 10 Tf 60 714 Td (  - Its own set of rotating hostnames) Tj ET
+BT /F1 10 Tf 60 700 Td (  - A destination IP) Tj ET
+BT /F1 10 Tf 60 686 Td (  - A consistent URI path) Tj ET
+BT /F1 10 Tf 50 666 Td (The first C2 is the one identified in the prior challenge. The second is a different) Tj ET
+BT /F1 10 Tf 50 652 Td (hostname/IP/URI combination with similar beaconing behavior.) Tj ET
+BT /F2 12 Tf 50 626 Td (Step 5 — Extract the second C2's details) Tj ET
+BT /F1 10 Tf 60 602 Td (  > **TODO:** Fill in after running the queries on Security Onion.) Tj ET
+BT /F1 9 Tf 50 582 Td (Field    Value) Tj ET
+BT /F1 10 Tf 50 569 Td (|-------|-------|) Tj ET
+BT /F1 9 Tf 50 555 Td (Hostname    `TODO`) Tj ET
+BT /F1 9 Tf 50 542 Td (Destination IP    `TODO`) Tj ET
+BT /F1 9 Tf 50 529 Td (URI    `TODO`) Tj ET
+BT /F1 10 Tf 50 510 Td (Tools used.) Tj ET
+BT /F1 9 Tf 50 490 Td (Tool    Why you used it) Tj ET
+BT /F1 10 Tf 50 477 Td (|------|----------------|) Tj ET
+BT /F1 9 Tf 50 463 Td (Security Onion Hunt    Query and filter Suricata alerts and Zeek logs) Tj ET
+BT /F1 9 Tf 50 450 Td (Suricata    Detected known C2 signatures in network traffic) Tj ET
+BT /F1 9 Tf 50 437 Td (Zeek HTTP logs    Recorded full HTTP metadata including hostnames, IPs, and URIs) Tj ET
+BT /F1 10 Tf 50 418 Td (Flag.) Tj ET
+BT /F3 10 Tf 50 398 Td (CTK{hostname|IPv4|URI}) Tj ET
+BT /F1 10 Tf 60 378 Td (  > **TODO:** Replace with the actual flag once the hostname, IP, and URI are confirmed.) Tj ET
+BT /F2 14 Tf 50 334 Td (LEARN — Defense) Tj ET
+BT /F1 10 Tf 50 306 Td (Root cause. The compromised workstation had malware installed that was configured to beacon out to) Tj ET
+BT /F1 10 Tf 50 292 Td (multiple C2 servers using rotating hostnames. The HTTP protocol was used because it blends in with) Tj ET
+BT /F1 10 Tf 50 278 Td (normal web traffic on port 80/443, making it harder to detect with basic firewall rules.) Tj ET
+BT /F1 10 Tf 50 258 Td (Impact. An active C2 channel gives an attacker full remote control of the compromised host. They) Tj ET
+BT /F1 10 Tf 50 244 Td (can exfiltrate data, move laterally, deploy ransomware, or maintain persistent access. Multiple) Tj ET
+BT /F1 10 Tf 50 230 Td (rotating C2 channels provide redundancy — blocking one does not stop the attacker.) Tj ET
+BT /F1 10 Tf 50 210 Td (Recommended fix.) Tj ET
+BT /F1 10 Tf 60 196 Td (  - Block the identified C2 hostnames and IPs at the firewall and DNS resolver.) Tj ET
+BT /F1 10 Tf 60 182 Td (  - Deploy DNS sinkholing for known malicious domains.) Tj ET
+BT /F1 10 Tf 60 168 Td (  - Use TLS inspection to detect C2 traffic hidden inside HTTPS.) Tj ET
+BT /F1 10 Tf 60 154 Td (  - Isolate the affected workstation and reimage it.) Tj ET
+BT /F1 10 Tf 50 134 Td (Prevention.) Tj ET
+BT /F1 10 Tf 60 120 Td (  - DNS filtering that blocks newly registered domains and suspicious TLDs.) Tj ET
+BT /F1 10 Tf 60 106 Td (  - Network monitoring with Suricata rules tuned for C2 beaconing patterns.) Tj ET
+BT /F1 10 Tf 60 92 Td (  - Outbound proxy that restricts direct HTTP/HTTPS from workstations.) Tj ET
+BT /F1 10 Tf 60 78 Td (  - EDR on endpoints to catch the malware before it phones home.) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 11 0 R /Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> >>
+endobj
+11 0 obj
+<< /Length 617 >>
+stream
+BT /F1 10 Tf 60 792 Td (- Regular threat hunting in Zeek HTTP logs for unusual beaconing intervals and low-entropy URI) Tj ET
+BT /F1 10 Tf 60 778 Td (paths.) Tj ET
+BT /F1 10 Tf 50 758 Td (Lessons learned. Rotating C2 is designed to survive takedowns, so a single block is never enough.) Tj ET
+BT /F1 10 Tf 50 744 Td (The key is to identify the pattern — same URI, same beaconing interval, same User-Agent — across) Tj ET
+BT /F1 10 Tf 50 730 Td (multiple hostnames. Grouping Zeek HTTP logs by URI path and destination IP is the fastest way to) Tj ET
+BT /F1 10 Tf 50 716 Td (spot rotation in Security Onion.) Tj ET
+endstream
+endobj
+xref
+0 12
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000272 00000 n 
+0000000340 00000 n 
+0000000486 00000 n 
+0000003837 00000 n 
+0000003983 00000 n 
+0000007548 00000 n 
+0000007696 00000 n 
+trailer
+<< /Size 12 /Root 1 0 R >>
+startxref
+8364
+%%EOF
